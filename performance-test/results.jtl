@@ -1,0 +1,99 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1772954488478,105,S2_01_Register_POST,200,OK,Scenario2_Register_Logout 2-1,text,true,,501,409,2,5,http://localhost:5000/api/auth/register,105,0,33
+1772954488478,105,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-1,text,true,,495,374,3,5,http://localhost:5000/api/auth/login,105,0,33
+1772954487349,105,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-1,,true,,495,374,3,5,null,105,1166,33
+1772954487349,105,TC05_Register,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario2_Register_Logout 2-1,,true,,501,409,2,5,null,105,1166,33
+1772954488828,61,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-2,text,true,,495,374,4,6,http://localhost:5000/api/auth/login,61,0,1
+1772954487826,61,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-2,,true,,495,374,4,6,null,61,1003,1
+1772954489326,85,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-3,text,true,,495,374,5,7,http://localhost:5000/api/auth/login,85,0,1
+1772954488323,85,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-3,,true,,495,374,5,7,null,85,1003,1
+1772954489329,84,S2_01_Register_POST,200,OK,Scenario2_Register_Logout 2-2,text,true,,501,409,2,7,http://localhost:5000/api/auth/register,84,0,1
+1772954488327,84,TC05_Register,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario2_Register_Logout 2-2,,true,,501,409,2,7,null,84,1003,1
+1772954489621,14,S2_02_Logout_GET,200,OK,Scenario2_Register_Logout 2-1,,true,,177,335,2,7,http://localhost:5000/api/auth/logout/69ad2378ad1b0c123e93b139,14,0,0
+1772954488620,14,TC06_Logout_After_Register,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario2_Register_Logout 2-1,,true,,177,335,2,7,null,14,1002,0
+1772954489621,30,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-1,text,true,,15290,337,5,6,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b10f,30,0,0
+1772954488620,30,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-1,,true,,15290,337,5,6,null,30,1002,0
+1772954489822,61,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-4,text,true,,495,374,6,7,http://localhost:5000/api/auth/login,61,0,2
+1772954488821,61,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-4,,true,,495,374,6,7,null,61,1002,2
+1772954489892,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-2,text,true,,15290,337,6,7,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b113,5,0,0
+1772954488890,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-2,,true,,15290,337,6,7,null,5,1003,0
+1772954490322,85,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-5,text,true,,495,374,7,8,http://localhost:5000/api/auth/login,85,0,2
+1772954489321,85,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-5,,true,,495,374,7,8,null,85,1004,2
+1772954490412,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-3,text,true,,15290,337,7,8,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b117,5,0,0
+1772954489411,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-3,,true,,15290,337,7,8,null,5,1002,0
+1772954490416,2,S2_02_Logout_GET,200,OK,Scenario2_Register_Logout 2-2,,true,,177,335,1,8,http://localhost:5000/api/auth/logout/69ad2379ad1b0c123e93b13f,2,0,0
+1772954489414,2,TC06_Logout_After_Register,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario2_Register_Logout 2-2,,true,,177,335,1,8,null,2,1002,0
+1772954490653,34,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-1,text,true,,267,402,7,7,http://localhost:5000/api/messages/getmsg,34,0,0
+1772954490823,60,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-6,text,true,,495,374,8,8,http://localhost:5000/api/auth/login,60,0,1
+1772954489820,60,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-6,,true,,495,374,8,8,null,60,1004,1
+1772954490886,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-4,text,true,,15290,337,8,8,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b11b,5,0,0
+1772954489884,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-4,,true,,15290,337,8,8,null,5,1002,0
+1772954490899,5,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-2,text,true,,267,402,8,8,http://localhost:5000/api/messages/getmsg,5,0,0
+1772954491320,60,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-7,text,true,,495,374,9,9,http://localhost:5000/api/auth/login,60,0,1
+1772954490318,60,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-7,,true,,495,374,9,9,null,60,1003,1
+1772954491412,7,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-5,text,true,,15290,337,9,9,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b11f,7,0,0
+1772954490411,7,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-5,,true,,15290,337,9,9,null,7,1001,0
+1772954491419,4,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-3,text,true,,267,402,9,9,http://localhost:5000/api/messages/getmsg,4,0,0
+1772954491688,39,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-1,text,true,,304,475,9,9,http://localhost:5000/api/messages/addmsg,39,0,0
+1772954489652,73,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-1,,true,,571,877,9,9,null,73,2002,0
+1772954491819,62,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-8,text,true,,495,374,10,10,http://localhost:5000/api/auth/login,62,0,2
+1772954490817,62,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-8,,true,,495,374,10,10,null,62,1003,2
+1772954491884,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-6,text,true,,15290,337,10,10,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b123,5,0,0
+1772954490884,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-6,,true,,15290,337,10,10,null,5,1001,0
+1772954491893,5,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-4,text,true,,267,402,10,10,http://localhost:5000/api/messages/getmsg,4,0,0
+1772954491905,6,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-2,text,true,,304,475,10,10,http://localhost:5000/api/messages/addmsg,6,0,0
+1772954489898,11,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-2,,true,,571,877,10,10,null,11,2002,0
+1772954492321,61,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-9,text,true,,495,374,10,10,http://localhost:5000/api/auth/login,60,0,1
+1772954491318,61,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-9,,true,,495,374,10,10,null,60,1003,1
+1772954492382,4,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-7,text,true,,15290,337,10,10,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b127,4,0,0
+1772954491381,4,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-7,,true,,15290,337,10,10,null,4,1002,0
+1772954492421,5,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-5,text,true,,267,402,10,10,http://localhost:5000/api/messages/getmsg,5,0,0
+1772954492425,22,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-3,text,true,,304,475,10,10,http://localhost:5000/api/messages/addmsg,22,0,0
+1772954490418,26,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-3,,true,,571,877,10,10,null,26,2004,0
+1772954492728,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-1,,true,,177,335,10,10,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b10f,2,0,0
+1772954491727,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-1,,true,,177,335,10,10,null,2,1002,0
+1772954492817,61,S1_01_Login_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-10,text,true,,495,374,9,9,http://localhost:5000/api/auth/login,61,0,1
+1772954491815,61,TC01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-10,,true,,495,374,9,9,null,61,1003,1
+1772954492883,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-8,text,true,,15290,337,9,9,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b12b,5,0,0
+1772954491882,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-8,,true,,15290,337,9,9,null,5,1002,0
+1772954492891,15,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-6,text,true,,267,402,9,9,http://localhost:5000/api/messages/getmsg,15,0,0
+1772954492900,12,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-4,text,true,,304,475,9,9,http://localhost:5000/api/messages/addmsg,12,0,0
+1772954490892,17,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-4,,true,,571,877,9,9,null,16,2003,0
+1772954492912,1,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-2,,true,,177,335,9,9,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b113,1,0,0
+1772954491911,1,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-2,,true,,177,335,9,9,null,1,1002,0
+1772954493385,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-9,text,true,,15290,337,8,8,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b12f,5,0,0
+1772954492382,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-9,,true,,15290,337,8,8,null,5,1004,0
+1772954493388,13,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-7,text,true,,267,402,8,8,http://localhost:5000/api/messages/getmsg,13,0,0
+1772954493428,5,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-5,text,true,,304,475,8,8,http://localhost:5000/api/messages/addmsg,5,0,0
+1772954491420,10,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-5,,true,,571,877,8,8,null,10,2003,0
+1772954493450,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-3,,true,,177,335,8,8,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b117,2,0,0
+1772954492448,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-3,,true,,177,335,8,8,null,2,1003,0
+1772954493881,5,S1_02_GetAllUsers_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-10,text,true,,15290,337,7,7,http://localhost:5000/api/auth/allusers/69ad230bad1b0c123e93b133,5,0,0
+1772954492879,5,TC02_GetAllUsers,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-10,,true,,15290,337,7,7,null,5,1003,0
+1772954493890,4,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-8,text,true,,267,402,7,7,http://localhost:5000/api/messages/getmsg,4,0,0
+1772954493908,7,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-6,text,true,,304,475,7,7,http://localhost:5000/api/messages/addmsg,7,0,0
+1772954493914,1,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-4,,true,,177,335,7,7,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b11b,1,0,0
+1772954491890,22,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-6,,true,,571,877,7,7,null,22,2003,0
+1772954492912,1,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-4,,true,,177,335,7,7,null,1,1003,0
+1772954494392,4,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-9,text,true,,267,402,6,6,http://localhost:5000/api/messages/getmsg,4,0,0
+1772954494402,4,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-7,text,true,,304,475,6,6,http://localhost:5000/api/messages/addmsg,4,0,0
+1772954492387,17,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-7,,true,,571,877,6,6,null,17,2003,0
+1772954494434,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-5,,true,,177,335,6,6,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b11f,2,0,0
+1772954493433,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-5,,true,,177,335,6,6,null,2,1001,0
+1772954494888,5,S1_03_GetMessages_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-10,text,true,,267,402,5,5,http://localhost:5000/api/messages/getmsg,5,0,0
+1772954494897,4,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-8,text,true,,304,475,5,5,http://localhost:5000/api/messages/addmsg,4,0,0
+1772954492889,8,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-8,,true,,571,877,5,5,null,8,2004,0
+1772954494916,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-6,,true,,177,335,5,5,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b123,2,0,0
+1772954493916,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-6,,true,,177,335,5,5,null,2,1000,0
+1772954495398,4,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-9,text,true,,304,475,4,4,http://localhost:5000/api/messages/addmsg,4,0,0
+1772954493391,8,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-9,,true,,571,877,4,4,null,8,2003,0
+1772954495407,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-7,,true,,177,335,4,4,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b127,2,0,0
+1772954494407,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-7,,true,,177,335,4,4,null,2,1001,0
+1772954495895,4,S1_04_AddMessage_POST,200,OK,Scenario1_Login_SendMessage_Logout 1-10,text,true,,304,475,3,3,http://localhost:5000/api/messages/addmsg,4,0,0
+1772954493887,9,TC03_SendMessage,200,"Number of samples in transaction : 2, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-10,,true,,571,877,3,3,null,9,2003,0
+1772954495903,1,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-8,,true,,177,335,3,3,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b12b,1,0,0
+1772954494902,1,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-8,,true,,177,335,3,3,null,1,1001,0
+1772954496403,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-9,,true,,177,335,2,2,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b12f,2,0,0
+1772954495402,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-9,,true,,177,335,2,2,null,2,1001,0
+1772954496900,2,S1_05_Logout_GET,200,OK,Scenario1_Login_SendMessage_Logout 1-10,,true,,177,335,1,1,http://localhost:5000/api/auth/logout/69ad230bad1b0c123e93b133,2,0,0
+1772954495899,2,TC04_Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Scenario1_Login_SendMessage_Logout 1-10,,true,,177,335,1,1,null,2,1001,0
